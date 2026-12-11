@@ -66,6 +66,6 @@ Como el `.env` se versiona, no pongas secretos ahí. Las variables `VUE_APP_*` q
 - El enlace a `/register` es visible y el backend `POST /signup` es público: cualquiera puede crear un usuario con acceso al panel.
 - Hay muchos `console.log` (incluido el token al iniciar sesión en `auth.service.js`).
 
-## Estado al 2026-12-10
+## Estado al 2026-12-11
 
-- El backend está integrando el proxy Fixie para hablar con WinHotel (falta que WinHotel autorice las IPs). **No requiere cambios en este frontend.**
+- Desde el 2026-12-11 el backend consulta WinHotel a través del proxy Fixie (IPs fijas autorizadas por WinHotel). **No requirió cambios en este frontend.**
